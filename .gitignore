@@ -1,0 +1,84 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+
+# Distribuição / empacotamento
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+*.manifest
+*.spec.bak
+
+# PyInstaller (mantém TratadorProd.spec versionado)
+# *.spec  ← spec principal fica no repositório
+
+# Testes e cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Tipos e linters
+.mypy_cache/
+.ruff_cache/
+.pytype/
+
+# IDEs e editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Cursor (logs locais; não ignorar .cursor/rules se usar)
+.cursor/projects/
+
+# SO — Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# SO — macOS (se alguém clonar em Mac)
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Segredos e ambiente local
+.env
+.env.*
+!.env.example
+*.pem
+credentials.json
+secrets/
+
+# Logs e temporários
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Dados de exemplo / saídas locais (não versionar exports reais)
+*_TRATADO.xlsx
+*.csv
+!docs/**/*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# pyenv
+.python-version
