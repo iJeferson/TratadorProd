@@ -334,13 +334,6 @@ Para alterar transformações, crie uma classe em [`tratador_prod/processing/tra
 
 ---
 
-## Como adicionar mais prints
-
-O README lista **somente** os arquivos que existem em `docs/images/`. Para incluir uma nova tela:
-
-1. Salve o PNG em `docs/images/` (ex.: `05-dashboard-filtros.png`).
-2. Adicione um bloco na seção [Galeria de telas](#galeria-de-telas), por exemplo:
-
 ```markdown
 ### Filtros do dashboard
 
