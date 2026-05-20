@@ -334,20 +334,6 @@ Para alterar transformações, crie uma classe em [`tratador_prod/processing/tra
 
 ---
 
-```markdown
-### Filtros do dashboard
-
-![Filtros](docs/images/05-dashboard-filtros.png)
-
-*Legenda da tela.*
-```
-
-3. Atualize a lista em [`docs/images/README.md`](docs/images/README.md) se quiser manter o inventário da pasta.
-
-**Privacidade:** em documentação compartilhada, anonimize CPF, nomes e protocolos nos prints.
-
----
-
 ## Licença e uso
 
 Projeto de uso interno/operacional. Ajuste licença e créditos conforme a política da sua organização.
